@@ -2,7 +2,7 @@
 
 Windsurf's old agent, Cascade, carried a built-in Memories feature: your own notes plus facts it picked up from past interactions, loaded into every new session. In June 2026 Cognition folded Windsurf into the Devin line as Devin Desktop, rewrote the local agent as Devin Local, and the memory went with the old agent. Devin Local's own documentation lists it plainly under limitations: the agent does not persist memories between sessions. This guide shows the gap, what the vendor offers instead, and the architecture that survives rebrands: memory stored outside the tool, in Vilix AI, read by every agent you run.
 
-Episode: [Agentic Pod EP75 on YouTube](YOUTUBE_URL)
+Episode: [Agentic Pod EP75 on YouTube](https://youtu.be/GwRTJIFig5g)
 Full post: [Windsurf's Memories Died With Cascade. Your Devin Local Sessions Start Blank.](https://vilix.ai/blog/windsurf-devin-local-memory-between-sessions/)
 
 ## The problem, concretely
@@ -90,4 +90,4 @@ Free forever on the free plan, with a 7-day Pro trial and no credit card require
 - Full post: https://vilix.ai/blog/windsurf-devin-local-memory-between-sessions/
 - Vilix AI: https://vilix.ai
 - Get started: https://vilix.ai/get-started
-- Episode: YOUTUBE_URL
+- Episode: https://youtu.be/GwRTJIFig5g
