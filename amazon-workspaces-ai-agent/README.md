@@ -2,7 +2,7 @@
 
 On November 29, 2026, AWS announced the preview of agentic capabilities in Amazon WorkSpaces. Every user's cloud desktop now includes an AI agent, configured for their role and governed by organizational policies. There are no separate AI tools to install, configure, or secure, so users start working with their agent from their first login.
 
-This guide covers what shipped, how the control model works, how to try the preview step by step, and the gotchas to know first. It goes with Agentic Pod EP76: YOUTUBE_URL
+This guide covers what shipped, how the control model works, how to try the preview step by step, and the gotchas to know first. It goes with Agentic Pod EP76: https://youtu.be/Iz1rCFZqeA8
 
 ## What the agent does
 
@@ -53,4 +53,4 @@ Instead of every team installing its own AI tools, IT gets one governed rollout:
 
 - AWS announcement, November 29, 2026: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/
 - Amazon WorkSpaces product page: https://aws.amazon.com/workspaces/
-- Episode: YOUTUBE_URL
+- Episode: https://youtu.be/Iz1rCFZqeA8
