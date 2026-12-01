@@ -2,7 +2,7 @@
 
 On November 30, 2026, SpaceXSI and Cursor brought their AI coding products together under one name: Grok Build. Cursor becomes the Grok Build desktop app, and the Grok Build TUI becomes its companion terminal product, now with Cursor's agent harness and third-party models built in.
 
-This guide covers what changed, what stayed the same, how to try the new Agents Window step by step, a real code mode workflow prompt, and the one deadline that can break team workflows. It goes with Agentic Pod EP78: YOUTUBE_URL
+This guide covers what changed, what stayed the same, how to try the new Agents Window step by step, a real code mode workflow prompt, and the one deadline that can break team workflows. It goes with Agentic Pod EP78: https://youtu.be/iyqXjH9I9gY
 
 ## What changed
 
@@ -84,4 +84,4 @@ If you currently tag `@Cursor` in Slack, GitHub, Linear, Jira, or other apps to 
 ## Sources
 
 - Official announcement, November 30, 2026: https://grok.com/news/cursor-is-now-grok-build
-- Episode: YOUTUBE_URL
+- Episode: https://youtu.be/iyqXjH9I9gY
