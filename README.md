@@ -86,6 +86,7 @@ No toy demos. Everything here runs on a schedule and does real work.
 | [Ternary Bonsai 2.5: Run a 27B Coding Model Locally in 5.9 GB](./ternary-bonsai-local-coding) | How to run PrismML's Ternary Bonsai 2.5 locally: what ternary weights are, download, llama.cpp and MLX run steps, wiring it into a local coding agent workflow, how to benchmark it on your own repo before trusting the claimed 75.6 on SWE-Bench Verified, gotchas, FAQ | Ternary Bonsai, PrismML, llama.cpp, MLX, local AI |
 
 | [Cascade Remembers the Project. Devin Local Memory That Survives the Next Rewrite](./devin-local-cascade-memory) | What Cascade Memories held in Windsurf, why Devin Local persists nothing between sessions after the Devin Desktop rebrand, the migration wizard and AGENTS.md fixes and how they strain, and the Vilix AI get_context / save_turn loop over MCP that keeps memory outside the tool: setup, prompts, FAQ | Windsurf, Devin Local, Cascade, Vilix AI, MCP |
+| [CrewAI Remembers the Insights. Crew Memory That Survives the Runner](./crewai-memory-between-runs) | What CrewAI memory=True actually persists (extracted insights in a local SQLite file, not the conversation), why ephemeral runners wipe it, why one crew's memory is an island, and the Vilix AI get_context / save_turn loop over MCP that keeps one shared memory outside every tool: setup, prompts, FAQ | CrewAI, Vilix AI, MCP |
 
 More coming. Each one gets its own folder with the same structure:
 
