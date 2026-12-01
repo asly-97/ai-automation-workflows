@@ -2,7 +2,7 @@
 
 CrewAI ships with memory. Pass memory=True and four memory types work together: short-term memory (ChromaDB plus RAG) for the current execution, long-term memory (SQLite) that persists extracted insights across sessions, entity memory (RAG) for people, places, and concepts, and contextual memory that combines the other three. The catch is in the details: long-term memory stores distilled insights, not the conversation, and it lives in a local SQLite file on the machine that ran the crew. Run the crew on a schedule, in a container, a cloud function, or a CI runner, and that file starts empty every run. This guide shows what actually persists, the three limits that hit scheduled operators hardest, and the architecture that fixes all three: memory stored outside every tool, in Vilix AI, read by your whole stack.
 
-Episode: [Agentic Pod EP77 on YouTube](YOUTUBE_URL)
+Episode: [Agentic Pod EP77 on YouTube](https://youtu.be/EdOuHAlbe-w)
 Full post: [Does CrewAI Remember Between Runs? What memory=True Actually Persists](https://vilix.ai/blog/does-crewai-remember-between-runs-what-memory-true-actually-persists/)
 
 ## The problem, concretely
@@ -93,4 +93,4 @@ Free plan forever, and a 7-day Pro trial with no credit card. You can export eve
 - Full post: https://vilix.ai/blog/does-crewai-remember-between-runs-what-memory-true-actually-persists/
 - Vilix AI: https://vilix.ai
 - Get started: https://vilix.ai/get-started
-- Episode: YOUTUBE_URL
+- Episode: https://youtu.be/EdOuHAlbe-w
