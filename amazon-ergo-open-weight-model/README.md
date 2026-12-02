@@ -2,7 +2,7 @@
 
 On December 1, 2026, at re:Invent in Las Vegas, Amazon released **Amazon Ergo**, its first home-grown open-weight foundation model, and made the weights free to download. Ergo is built for software engineering and long, multi-step agent work. This guide shows what it is, what Amazon reports about it, and how to run it two ways: managed on Amazon Bedrock, or self-hosted from the Hugging Face weights.
 
-Watch the episode: YOUTUBE_URL
+Watch the episode: https://youtu.be/dQp39BuvsyY
 
 ## What Ergo is
 
