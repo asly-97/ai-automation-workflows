@@ -2,7 +2,7 @@
 
 Since the Winter '26 update, Shopify Sidekick remembers between sessions: past conversations for about three months, the preferences you state explicitly, how you like information presented, and your recent admin activity from about the last 12 hours. That memory is real and useful inside the admin. It is also time-boxed, it belongs to one user rather than the store team, theme editor conversations never enter it, and it lives only inside Shopify. The Flow workflows and scheduled automations around your store never see any of it. This guide shows what actually persists, the two clocks and three boundaries that catch operators out, and the architecture that fixes the gap: memory stored outside every tool, in Vilix AI, read by your whole stack.
 
-Episode: [Agentic Pod EP79 on YouTube](YOUTUBE_URL)
+Episode: [Agentic Pod EP79 on YouTube](https://youtu.be/GBkNK7TYHgk)
 Full post: [Does Shopify Sidekick Remember Between Sessions? What Actually Persists](https://vilix.ai/blog/does-shopify-sidekick-remember-between-sessions/)
 
 ## The problem, concretely
@@ -97,4 +97,4 @@ Vilix AI is a cloud hosted memory layer connected over MCP. The automation calls
 - Full post: https://vilix.ai/blog/does-shopify-sidekick-remember-between-sessions/
 - Vilix AI: https://vilix.ai
 - Get started: https://vilix.ai/get-started
-- Episode: YOUTUBE_URL
+- Episode: https://youtu.be/GBkNK7TYHgk
