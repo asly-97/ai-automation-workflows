@@ -91,6 +91,8 @@ No toy demos. Everything here runs on a schedule and does real work.
 | [CrewAI Remembers the Insights. Crew Memory That Survives the Runner](./crewai-memory-between-runs) | What CrewAI memory=True actually persists (extracted insights in a local SQLite file, not the conversation), why ephemeral runners wipe it, why one crew's memory is an island, and the Vilix AI get_context / save_turn loop over MCP that keeps one shared memory outside every tool: setup, prompts, FAQ | CrewAI, Vilix AI, MCP |
 | [Shopify Sidekick Remembers the Chats. Store Memory That Outlives Three Months](./shopify-sidekick-memory-between-sessions) | What Shopify Sidekick actually persists (past conversations for about three months, explicit and implicit preferences, and the last 12 hours of admin activity), why theme editor work is excluded, why memory is per user and locked inside Shopify, and the Vilix AI get_context / save_turn loop over MCP that gives Flow and scheduled automations one shared memory: setup, prompts, FAQ | Shopify Sidekick, Vilix AI, MCP |
 
+| [Taskiq Remembers the Return Value. Memory That Survives the Next Run](./taskiq-memory-between-runs) | What Taskiq actually persists (a broker message with name, arguments and labels, and one return value per task ID in an optional result backend), why TaskiqState and the scheduler are not run memory, and the Vilix AI get_context / save_turn loop over MCP that gives every recurring task a past: setup, prompts, FAQ | Taskiq, Vilix AI, MCP |
+
 More coming. Each one gets its own folder with the same structure:
 
 ```
