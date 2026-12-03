@@ -2,7 +2,7 @@
 
 Taskiq is a modern async task queue for Python. A broker message carries a task name, its arguments, and its labels. That is delivery, and Taskiq does it well. It is not memory: two messages for the same task, sent a week apart, have no built in link, the optional result backend stores one return value under one task ID for a caller who kept that ID, TaskiqState holds worker resources rather than run history, and the scheduler carries timing forward and nothing else. This guide shows what actually persists, where the gaps bite a recurring AI task, and the architecture that fixes them: memory stored outside the queue, in Vilix AI, read by every run.
 
-Episode: [Agentic Pod EP81 on YouTube](YOUTUBE_URL)
+Episode: [Agentic Pod EP81 on YouTube](https://youtu.be/Azvq_ghTQHk)
 Full post: [Does Taskiq Remember Between Runs?](https://vilix.ai/blog/does-taskiq-remember-between-runs/)
 
 ## The problem, concretely
@@ -87,4 +87,4 @@ Vilix AI is a cloud hosted memory layer connected over MCP. The task calls get_c
 - Vilix AI: https://vilix.ai
 - Get started: https://vilix.ai/get-started
 - Full post: https://vilix.ai/blog/does-taskiq-remember-between-runs/
-- Episode: YOUTUBE_URL
+- Episode: https://youtu.be/Azvq_ghTQHk
