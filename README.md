@@ -94,6 +94,7 @@ No toy demos. Everything here runs on a schedule and does real work.
 
 | [Taskiq Remembers the Return Value. Memory That Survives the Next Run](./taskiq-memory-between-runs) | What Taskiq actually persists (a broker message with name, arguments and labels, and one return value per task ID in an optional result backend), why TaskiqState and the scheduler are not run memory, and the Vilix AI get_context / save_turn loop over MCP that gives every recurring task a past: setup, prompts, FAQ | Taskiq, Vilix AI, MCP |
 | [Dify Remembers the Chat. Memory That Survives the Next Run](./dify-memory-between-runs) | What Dify actually persists (conversation memory and conversation variables inside one Chatflow conversation, an agent node memory window on TokenBufferMemory, Knowledge Base documents), why a scheduled Workflow starts from zero, and the Vilix AI get_context / save_turn loop over MCP that gives every recurring run a past: setup, prompts, FAQ | Dify, Vilix AI, MCP |
+| [Gemini 4 Live: Real-Time Voice Agents and Live Translation](./gemini4-live-voice-agents) | How to use Gemini 4 Live and Live Translate, launched December 2, 2026: the reported 0.39 second first audio, Tau Voice v2 79.6 percent, adjustable thinking, proactive video, the 2,000 plus voices, and how to test both in the Gemini app, Translate, Meet, and the Live API | Gemini 4 Live, Live Translate, Google AI Studio, voice agents |
 
 More coming. Each one gets its own folder with the same structure:
 
