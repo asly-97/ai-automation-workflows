@@ -98,6 +98,8 @@ No toy demos. Everything here runs on a schedule and does real work.
 | [Azure AI Foundry Remembers the Thread. Memory That Survives the Next Run](./azure-ai-foundry-memory-between-runs) | What Azure AI Foundry actually persists (thread history server-side, resumed by reusing the thread ID, Microsoft managed or Bring Your Own Storage), why a scheduled run that creates a fresh thread starts from zero, and the Vilix AI get_context / save_turn loop over MCP that gives every recurring run a past: setup, prompts, FAQ | Azure AI Foundry, Vilix AI, MCP |
 | [Gemini 4 Live: Real-Time Voice Agents and Live Translation](./gemini4-live-voice-agents) | How to use Gemini 4 Live and Live Translate, launched December 2, 2026: the reported 0.39 second first audio, Tau Voice v2 79.6 percent, adjustable thinking, proactive video, the 2,000 plus voices, and how to test both in the Gemini app, Translate, Meet, and the Live API | Gemini 4 Live, Live Translate, Google AI Studio, voice agents |
 
+| [Qwen4-35B-A3B: Run the New Open Multimodal Model Locally](./qwen4-35b-a3b-local-agents) | What Qwen4-35B-A3B actually shipped on December 4, 2026 (about 35B main, about 3.8B active per token, about 56B total, 1M context, Apache 2.0), how to run it on your desk with llama.cpp GGUF builds and MTP drafting, how to serve a team with vLLM or SGLang, and the checkpoint evaluation warning from the release itself | Qwen4, llama.cpp, vLLM, SGLang, Hugging Face |
+
 More coming. Each one gets its own folder with the same structure:
 
 ```
