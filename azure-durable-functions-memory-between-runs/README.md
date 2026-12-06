@@ -2,7 +2,7 @@
 
 Azure Durable Functions is Microsoft's framework for stateful orchestrations on Azure Functions. Its memory is real, and it lives in one orchestration's history: the framework records an append-only history of everything the orchestration did, checkpoints it into the task hub at every await or yield, and replays it on wake so local variables rebuild to exactly where execution paused, even after the process recycles or the virtual machine reboots. A new instance is a different story. It starts with only its code, its configuration, and the JSON input it was given, and it never opens the previous instance's history. Durable entities persist small JSON values between runs, and continue-as-new carries exactly one packed JSON value into the next generation. This guide shows what actually persists, where the gap bites a scheduled AI agent, and the architecture that fixes it: memory stored outside the orchestration, in Vilix AI, read by every run.
 
-Episode: Agentic Pod EP87 on YouTube (link added when published)
+Episode: [Agentic Pod EP87 on YouTube](https://youtu.be/XuuJQY4d8kw)
 Full post: [Does Azure Durable Functions Remember Between Runs?](https://vilix.ai/blog/does-azure-durable-functions-remember-between-runs/)
 
 ## The problem, concretely
