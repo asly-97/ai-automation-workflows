@@ -103,6 +103,8 @@ No toy demos. Everything here runs on a schedule and does real work.
 | [Azure Durable Functions Remembers the History. Memory That Survives the Next Run](./azure-durable-functions-memory-between-runs) | What Azure Durable Functions actually persists (an append-only orchestration history checkpointed into the task hub and replayed on wake, durable entities holding small JSON values, continue-as-new carrying one packed value), why a new instance starts with only its input and never inherits the previous history, and the Vilix AI get_context / save_turn loop over MCP that gives every recurring run a past: setup, prompts, FAQ | Azure Durable Functions, Vilix AI, MCP |
 | [Chronos-3: Steering Forecasts With Plain English](./chronos-3-text-forecasts) | What Amazon's Chronos-3 shipped on December 4, 2026 (five sizes, Apache 2.0, text steering), how the translator and restricted vocabulary work, step by step testing on your own series, the three Amazon examples, cost notes, and the native horizon total | Chronos-3, Amazon, Hugging Face, forecasting |
 
+| [CopilotKit Remembers the Thread. Memory That Survives the Next Run](./copilotkit-memory-between-sessions) | What CopilotKit actually persists (shared state synced live between the React UI and the agent over AG-UI, Threads in the Intelligence platform holding messages, generative UI, approvals, shared state, voice, and files), why agents outside that one app still start blank, and the Vilix AI get_context / save_turn loop over MCP that gives every tool and scheduled agent one shared memory: setup, prompts, FAQ | CopilotKit, Vilix AI, MCP |
+
 More coming. Each one gets its own folder with the same structure:
 
 ```
