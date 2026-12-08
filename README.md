@@ -104,6 +104,7 @@ No toy demos. Everything here runs on a schedule and does real work.
 | [Chronos-3: Steering Forecasts With Plain English](./chronos-3-text-forecasts) | What Amazon's Chronos-3 shipped on December 4, 2026 (five sizes, Apache 2.0, text steering), how the translator and restricted vocabulary work, step by step testing on your own series, the three Amazon examples, cost notes, and the native horizon total | Chronos-3, Amazon, Hugging Face, forecasting |
 
 | [CopilotKit Remembers the Thread. Memory That Survives the Next Run](./copilotkit-memory-between-sessions) | What CopilotKit actually persists (shared state synced live between the React UI and the agent over AG-UI, Threads in the Intelligence platform holding messages, generative UI, approvals, shared state, voice, and files), why agents outside that one app still start blank, and the Vilix AI get_context / save_turn loop over MCP that gives every tool and scheduled agent one shared memory: setup, prompts, FAQ | CopilotKit, Vilix AI, MCP |
+| [UiPath Automation Suite 2.2610: Agents Inside Your Own Walls](./uipath-agents-on-prem) | What UiPath Automation Suite 2.2610 shipped on December 2, 2026 (the 2026 LTS with the full agentic stack on AKS, EKS, OpenShift, GKE, Rancher, and Linux), Conversational Agents and Delegate, IXP document extraction without dedicated GPUs, step by step install with uipathctl, and the air gapped option | UiPath, Kubernetes, RPA, agentic AI |
 
 More coming. Each one gets its own folder with the same structure:
 
