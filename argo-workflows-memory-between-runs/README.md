@@ -2,7 +2,7 @@
 
 Argo Workflows is an open-source, container-native workflow engine for Kubernetes. A Workflow is a Kubernetes resource, each step or DAG task runs in its own pod, and the controller records node status, handles retries, and decides what runs next. Inside that one Workflow, parameters pass small values between templates and artifacts pass files through a repository such as S3, GCS, or MinIO. All of it belongs to that Workflow, with its own name and UID. A new Workflow, including every CronWorkflow run, starts with only the parameters and artifacts it was submitted with. This guide shows what actually persists, where the gap bites, and the architecture that fixes it: memory stored outside the Workflow, in Vilix AI, read by every run and every tool.
 
-Episode: Agentic Pod EP91 on YouTube (link added after publish)
+Episode: [Agentic Pod EP91 on YouTube](https://youtu.be/CpUCl_dI670)
 Full post: [Does Argo Workflows Remember Between Runs?](https://vilix.ai/blog/does-argo-workflows-remember-between-runs/)
 
 ## The problem, concretely
