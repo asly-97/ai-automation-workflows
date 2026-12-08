@@ -2,7 +2,7 @@
 
 CopilotKit is an open-source frontend stack for agents. It connects your React app to an agent over the AG-UI protocol, renders the agent's UI inside your product, and syncs shared state between the UI and the agent while a session runs. Durable memory across sessions comes from its Intelligence platform, where a Thread persists messages, generative UI, approvals, shared state, voice, and files. That memory lives inside your CopilotKit app. An agent outside that app, in another tool or on a schedule, still starts blank unless it reads a memory layer of its own. This guide shows what actually persists, where the gap bites, and the architecture that fixes it: memory stored outside the app, in Vilix AI, read by every tool and agent.
 
-Episode: Agentic Pod EP89 on YouTube (link added after publish)
+Episode: [Agentic Pod EP89 on YouTube](https://youtu.be/NQn1V4V3vyE)
 Full post: [Does CopilotKit Remember Between Sessions?](https://vilix.ai/blog/does-copilotkit-remember-between-sessions/)
 
 ## The problem, concretely
