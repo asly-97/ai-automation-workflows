@@ -2,7 +2,7 @@
 
 Solid Queue is the database-backed Active Job backend that ships as the default in Rails 8. Every job is written as a row in the solid_queue_jobs table before a worker touches it, holding the job class name, the serialized arguments, the queue name, the priority, an optional concurrency key, and timestamps. Around that master record, the execution tables (ready, scheduled, claimed, blocked, and failed executions) describe delivery: where a job is, when it should run, whether it finished, and how it failed. No table records what a job concluded or what the next job should do differently. This guide shows what actually persists, where the gap bites, and the architecture that fixes it: memory stored outside the job row, in Vilix AI, read by every run and every tool.
 
-Episode: Agentic Pod EP93 on YouTube (link added after publish)
+Episode: [Agentic Pod EP93 on YouTube](https://youtu.be/k8H_Hj8j6aM)
 Full post: [Does Solid Queue Remember Between Runs?](https://vilix.ai/blog/does-solid-queue-remember-between-runs/)
 
 ## The problem, concretely
