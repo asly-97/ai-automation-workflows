@@ -120,3 +120,4 @@ workflow-name/
 ## Using these
 
 Everything is MIT licensed. Copy, adapt, break it. If something is unclear or you hit an issue, open an issue and I'll answer it.
+| [Solid Queue Remembers the Job. Memory That Survives the Next Run](./solid-queue-memory-between-runs) | What Solid Queue actually persists (every job as a durable row in solid_queue_jobs with its class and arguments, the ready, scheduled, claimed, blocked, and failed execution tables, finished rows kept for audit, and recurring execution rows that only dedup a slot), why the next job still starts with only its own arguments and never inherits what the last job concluded, and the Vilix AI get_context / save_turn loop over MCP that gives every run and tool one shared memory: setup, prompts, FAQ | Solid Queue, Rails, Vilix AI, MCP |
