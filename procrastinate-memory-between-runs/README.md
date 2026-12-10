@@ -2,7 +2,7 @@
 
 Procrastinate is a PostgreSQL-based task queue for Python. A function is decorated as a task, calling it in a special way defers a job instead of running the function on the spot, and a worker picks that job up elsewhere, now or in the future. Deferring writes a job row in Postgres holding the task name, the arguments passed at defer time, the queue, the scheduled time, and the priority, along with any lock or queueing lock. Jobs move from todo to doing to succeeded or failed. That status record is genuinely useful for an operator, but it is a verdict, not a summary, and nothing delivers it to the next job. This guide shows what actually persists, where the gap bites, and the architecture that fixes it: memory stored outside the job row, in Vilix AI, read by every run and every tool.
 
-Episode: Agentic Pod EP95 on YouTube (link added after publish)
+Episode: [Agentic Pod EP95 on YouTube](https://youtu.be/M6FVi_S5_XY)
 Full post: [Does Procrastinate Remember Between Runs?](https://vilix.ai/blog/does-procrastinate-remember-between-runs/)
 
 ## The problem, concretely
