@@ -109,6 +109,7 @@ No toy demos. Everything here runs on a schedule and does real work.
 | [Emergent Video Agent: Make a Video Ad From One Prompt](./emergent-video-agent) | What Emergent launched on December 8, 2026: Video Agent (prompt to finished video ad, over 300 templates, stage approvals, 720p or 1080p exports) and Social Media Manager (one post adapted to Instagram, Facebook, LinkedIn, YouTube and X, approval first, performance based suggestions), step by step | Emergent, AI video, AI marketing, agentic AI |
 | [Canva Cora: Build a Whole Design Project With One Agent](./canva-cora) | What Canva launched on December 8, 2026: Cora, one AI agent for the whole Visual Suite (fully editable designs, live templates, background tasks, Standard Premium and Ultra tiers), step by step | Canva, AI design, agentic AI |
 | [Proton Lumo Code: Code With an Open Source Agent That Keeps Your Code Private](./proton-lumo-code) | What Proton launched on December 10, 2026: Lumo Code, an open source terminal coding agent (project folder only, Plan mode, diff review, model choice including local models, Hunting watch mode), step by step | Proton, coding agents, agentic AI |
+| [Perplexity Browser in the Agent API: Let Your Agent Click, Fill Forms, and Finish the Job](./perplexity-browser-agent-api) | What Perplexity launched on December 10, 2026: a Chromium browser tool in the Agent API (23 functions, accessibility tree reading, Code Mode scripts, live view), step by step | Perplexity, browser agents, agentic AI |
 
 More coming. Each one gets its own folder with the same structure:
 
