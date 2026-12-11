@@ -2,7 +2,7 @@
 
 Sierra is a customer support AI platform whose Agent memory is a genuine feature: the agent personalizes experiences for each customer based on real time context from conversation history. Its Agent Data Platform unifies structured customer data, billing history, purchases and account information, with the unstructured record of past conversations, so a customer who chatted on Monday does not re-explain the problem when they call on Friday. Sierra's Agent OS also connects to systems of record, order management, CRM and knowledge bases, and lets agents take real actions like processing returns or updating accounts. That memory belongs to Sierra, scoped to the customer relationship, inside an enterprise platform with custom outcome based contracts and no self serve plan, public pricing or free tier. This guide shows what persists, where the gap bites for the agents around Sierra, and the architecture that fixes it: operational memory in Vilix AI, read by every run and every tool.
 
-Episode: Agentic Pod EP97 on YouTube (link added after publish)
+Episode: [Agentic Pod EP97 on YouTube](https://youtu.be/P2La9_E42S4)
 Full post: [Sierra Remembers Your Customers. Your Scheduled Agents Still Start From Zero.](https://vilix.ai/blog/sierra-remembers-your-customers-your-scheduled-agents-still-start-from-zero/)
 
 ## The problem, concretely
