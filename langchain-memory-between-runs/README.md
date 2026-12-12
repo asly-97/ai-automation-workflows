@@ -2,7 +2,7 @@
 
 LangChain is an agent framework whose memory is two separate mechanisms you opt into. A checkpointer saves a thread's message history step by step, so a conversation can resume. A store saves long term knowledge, facts, preferences, and conventions, that any thread can look up. By default an agent built with create_react_agent is stateless between runs. MemorySaver keeps one thread coherent while the process is alive and loses everything when it restarts. SqliteSaver keeps thread history across restarts on one machine. A Postgres checkpointer plus a store shares knowledge across threads, at the cost of operating the database, the migrations, the embedding model, and the namespace scheme yourself. And all of it stays inside that deployment: your other tools cannot read it or write it. This guide shows what persists, where the gap bites for scheduled agents, and the architecture that fixes it: operational memory in Vilix AI, read by every run and every tool.
 
-Episode: Agentic Pod EP99 on YouTube (link added after publish)
+Episode: [Agentic Pod EP99 on YouTube](https://youtu.be/mimyNDHuAEw)
 Full post: [Does LangChain Remember Between Runs? What Actually Persists](https://vilix.ai/blog/does-langchain-remember-between-runs/)
 
 ## The problem, concretely
