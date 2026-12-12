@@ -120,6 +120,8 @@ workflow-name/
   config/       schemas and data formats
 ```
 
+| [LangChain Remembers the Thread. Memory That Survives the Next Run](./langchain-memory-between-runs) | What LangChain actually persists (a checkpointer replays one thread's message history keyed by thread_id, MemorySaver loses it on restart, SqliteSaver keeps it on one machine, a Postgres store shares facts across threads while you operate the database, migrations, embeddings and namespaces), why your scheduled agents still start from zero between deployments, and the Vilix AI get_context / save_turn loop over MCP that gives every run and tool one shared memory of the work: setup, prompts, FAQ | LangChain, LangGraph, Vilix AI, MCP |
+
 ## Using these
 
 Everything is MIT licensed. Copy, adapt, break it. If something is unclear or you hit an issue, open an issue and I'll answer it.
