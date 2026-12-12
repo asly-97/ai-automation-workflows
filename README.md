@@ -110,6 +110,7 @@ No toy demos. Everything here runs on a schedule and does real work.
 | [Canva Cora: Build a Whole Design Project With One Agent](./canva-cora) | What Canva launched on December 8, 2026: Cora, one AI agent for the whole Visual Suite (fully editable designs, live templates, background tasks, Standard Premium and Ultra tiers), step by step | Canva, AI design, agentic AI |
 | [Proton Lumo Code: Code With an Open Source Agent That Keeps Your Code Private](./proton-lumo-code) | What Proton launched on December 10, 2026: Lumo Code, an open source terminal coding agent (project folder only, Plan mode, diff review, model choice including local models, Hunting watch mode), step by step | Proton, coding agents, agentic AI |
 | [Perplexity Browser in the Agent API: Let Your Agent Click, Fill Forms, and Finish the Job](./perplexity-browser-agent-api) | What Perplexity launched on December 10, 2026: a Chromium browser tool in the Agent API (23 functions, accessibility tree reading, Code Mode scripts, live view), step by step | Perplexity, browser agents, agentic AI |
+| [Devin Bots and Outposts: Run a Cloud Agent on Machines You Own](./devin-bots-outposts) | What Cognition announced on December 11, 2026: Devin Bots can set up and use outposts, a named session queue served by workers on your own machines, step by step with the access warning from the docs | Devin, Cognition, coding agents, agentic AI |
 
 More coming. Each one gets its own folder with the same structure:
 
