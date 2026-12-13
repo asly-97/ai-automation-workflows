@@ -2,7 +2,7 @@
 
 Slack Workflow Builder carries no memory from one run to the next. Inside a single run, a workflow has real working memory: the trigger supplies the starting data, and each step can pass its output forward as a variable, so a later step can post a summary built from earlier answers. When the run finishes, those variables are discarded. The next run, whether it starts from a shortcut, a channel message, a webhook, or a schedule, begins with only the data attached to its own trigger. What survives a run is not memory a workflow loads: Slack messages, threads, canvases, and lists persist as content for people; a connected app keeps a value in its own schema; and datastores in coded workflow apps persist typed items under a primary key and attributes defined in code. None of the three gives the next run the previous run's reasoning, and none loads automatically when a run begins. This guide shows what persists, where the gap bites for scheduled workflows with AI steps, and the architecture that fixes it: operational memory in Vilix AI, read by every run and every tool.
 
-Episode: Agentic Pod EP101 on YouTube (link added after publish)
+Episode: [Agentic Pod EP101 on YouTube](https://youtu.be/KaVlb80Sm-8)
 Full post: [Does Slack Workflow Builder Remember Between Runs?](https://vilix.ai/blog/does-slack-workflow-builder-remember-between-runs/)
 
 ## The problem, concretely
