@@ -2,7 +2,7 @@
 
 Dagster keeps an excellent record and no agent memory. Run storage keeps the history of runs with per run event logs and compute logs, so an operator can replay a failed step at 3 AM and see which op ran, what it emitted, and where it stopped. Materialized assets persist through an IO manager, so a later run can load yesterday's asset as an input instead of recomputing it, with partitions extending that across days, clients, or regions. Sensor cursors persist too, so a sensor picks up from the last key or timestamp processed and avoids reprocessing the same files. None of these is a memory an AI step reads: a new run never opens the previous run's event log as input, an asset holds a value rather than the conversation and reasoning around it, and a cursor holds one position value rather than an accumulated past. This guide shows what persists, where the gap bites for scheduled AI steps, and the architecture that fixes it: shared memory in Vilix AI, read by every run and every tool.
 
-Episode: Agentic Pod EP103 on YouTube (link added after publish)
+Episode: [Agentic Pod EP103 on YouTube](https://youtu.be/6-fV5qhqhJ0)
 Full post: [Dagster Remembers Every Run. Your AI Steps Still Start Each Run Blank.](https://vilix.ai/blog/dagster-remembers-every-run-your-ai-steps-still-start-each-run-blank/)
 
 ## The problem, concretely
