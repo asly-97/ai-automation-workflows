@@ -2,7 +2,7 @@
 
 Every Monday at 8 AM, a Power Automate flow wakes up a Copilot Studio agent. It reads the support queue, drafts replies, and flags the escalations. And every single Monday, it does all of that with no idea what happened the Monday before. Copilot Studio keeps real session memory: topic variables track working state, global variables carry user level state across topics, and system variables identify the user and the conversation. The wall is the session boundary. When the conversation ends, or when a scheduled flow starts a fresh run, the agent starts blank. Microsoft's own agent samples say it plainly: persistent memory across sessions requires external storage, typically Dataverse, SharePoint, or Azure Cosmos DB. This guide shows what persists, what the built in routes cost, and the architecture that fixes it: shared memory in Vilix AI, read by every run and every tool.
 
-Episode: link added after publish
+Episode: [Agentic Pod EP105 on YouTube](https://youtu.be/BlRBFbtcW9k)
 Full post: [How to Give a Copilot Studio Agent Persistent Memory Between Runs](https://vilix.ai/blog/how-to-give-copilot-studio-agent-persistent-memory-between-runs/)
 
 ## The problem, concretely
