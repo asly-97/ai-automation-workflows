@@ -2,7 +2,7 @@
 
 Grafana Alloy is the telemetry collector that replaced Grafana Agent: one process, built from components wired into pipelines, collecting metrics, logs, traces, and profiles and forwarding them to wherever they belong. It restarts constantly in real deployments, for config reloads, upgrades, and pod rescheduling. When Alloy comes back, what does it still know? The documented answer is real, useful, and entirely about data in motion: a positions file for log offsets, a write-ahead log for undelivered metrics, and an optionally persistent queue for OpenTelemetry exports, all of it only as durable as the --storage.path volume. None of it is about reasoning. Yesterday's incident summary, the hypothesis that was ruled out, the escalation that was already sent, and the threshold that was tuned for a reason live nowhere in Alloy. This guide shows what persists, where the wall sits, and the architecture that fixes it: shared memory in Vilix AI, read by every run and every tool.
 
-Episode: link added after publish
+Episode: [Agentic Pod EP107 on YouTube](https://youtu.be/0V_sQfSgJmE)
 Full post: [Does Grafana Alloy Remember Between Runs?](https://vilix.ai/blog/does-grafana-alloy-remember-between-runs/)
 
 ## The problem, concretely
