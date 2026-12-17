@@ -2,7 +2,7 @@
 
 You ship an agent with Pydantic AI and put it on a schedule: every morning it reads the support inbox, drafts replies, and flags the tricky ones. Day one looks great. Day four, it flags a ticket it already resolved on day two, drafts a reply that contradicts the answer it gave yesterday, and asks the customer a question they already answered last week. Nothing crashed. Pydantic AI gives you continuity inside a conversation, not memory across days: each agent.run() call is a separate run with a fresh run ID, and the previous message history only comes back if you stored it and fed it back yourself. This guide shows what persists, where the wall sits, the three honest ways to build the missing layer, and the architecture that fixes it: shared memory in Vilix AI, read by every run and every tool.
 
-Episode: link added after publish
+Episode: [Agentic Pod EP109 on YouTube](https://youtu.be/16OyVq3nn0s)
 Full post: [Your Pydantic AI Agent Forgets Between Runs. Here Are the Memory Options That Work.](https://vilix.ai/blog/pydantic-ai-agent-memory-between-runs-options/)
 
 ## The problem, concretely
