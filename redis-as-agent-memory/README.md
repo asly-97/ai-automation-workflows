@@ -2,7 +2,7 @@
 
 Your scheduled agent already runs on Redis. It sits behind your n8n queue, caches your API responses, and holds your rate-limit counters, so when the agent keeps waking up blank, the obvious thought arrives: just store the memory in Redis. The thought is half right. Redis is genuinely good at the mechanical half of memory: fast structured state with TTLs, hashes, sorted sets, Streams, and even vector search. But Redis is storage, not a memory manager. It stores bytes and never decides anything about them: nobody extracts the facts worth keeping, ranks what matters tonight, forces the agent to read before it plans, shares the memory across tools, or resolves conflicts. This guide shows what Redis actually gives an agent, the five jobs it never does, the honest DIY bill, and the architecture that fixes it: Redis as the hot layer, Vilix AI as the memory layer on top.
 
-Episode: link added after publish
+Episode: [Agentic Pod EP111 on YouTube](https://youtu.be/NxQkf-h4_C4)
 Full post: [Can You Use Redis as AI Agent Memory? The Honest Answer for Automation Builders](https://vilix.ai/blog/can-you-use-redis-as-ai-agent-memory-honest-answer/)
 
 ## The problem, concretely
