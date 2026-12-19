@@ -1,32 +1,36 @@
-# Perplexity for Engineering: The Coding Agent That Swaps Models Mid-Task, Step by Step
+# Muse Glimmer 1.5: Run a 30B Local Agent on One GPU, Step by Step
 
-On December 17, 2026, Perplexity launched Perplexity for Engineering, a coding agent built for work across local development environments, remote machines, and the cloud. This guide walks through what it does, how to set it up, a safe starter workflow, and the limits to know before your first session.
+On December 18, 2026, Meta released Muse Glimmer 1.5, a 30 billion parameter dense multimodal model under the Apache 2.0 licence, built for agentic coding work on a Mac or PC with a single consumer GPU. This guide walks through what shipped, how the model fits on one GPU, how to try it step by step, and the limits to know before your first session.
 
-## What Perplexity for Engineering does
+## What Muse Glimmer 1.5 does
 
-- Coding agent that orchestrates frontier models from one workspace, in the Mac app or the Perplexity CLI.
-- Code Mode, its harness, keeps the context a task needs (the conversation, codebase knowledge, and product decisions) independent of the model.
-- Switch models between messages inside one task, even across providers, and the task keeps its history.
-- Pair two models on one task: one writes the code, the other reviews it.
-- Connected Devices links a laptop, a workstation, and remote Linux or GPU servers. Import existing SSH configs and choose the machine for each task.
-- Teammates are persistent agents with standing assignments. They keep working after the laptop closes, check in and report progress, and take no consequential actions without approval.
-- Track tasks and review diffs from the web, Slack, iOS, or Android.
+- Open weights 30B dense multimodal model: text, images, and video go in, text comes out. No audio in or out.
+- Same architecture as Muse Glimmer 1.0. Meta says the gains came from training, not scale.
+- Built for agents, not just chat: tool calling and multi session support through Meta's open sourced muse-inference package, which starts a local HTTP server.
+- Also runs in llama.cpp, vLLM, and SGLang.
+- Ships in full precision plus INT4 and NVFP4 quantized checkpoints, so you can pick the build that fits your hardware.
 
 ## Reported results
 
-- Artificial Analysis Coding Agent Index v2.1: top score 60.2, from a multi-model setup with Gemini 4 Carbon (high) writing and Claude Opus 5.5 as critic (max). Perplexity post, December 17, 2026.
-- Terminal-Bench 4.1 Computer runs: pass rates within 2 points of each native harness in Perplexity's own runs, for example 56% versus Claude Code at 55% for Claude Opus 5.5, at $3.04 versus $4.31 average cost. Perplexity reports 21% lower API cost than Codex and 28% lower than Claude Code.
-- CobbleDB, Perplexity's page retrieval storage system: two engineers worked with hundreds of agents for two months, and median batch read time fell from 31.4 ms to 5.6 ms after the migration.
-- Perplexity reports that the vast majority of its pull requests are now authored, reviewed, and merged with Perplexity Computer.
+- DeepSWE v1.1: 74.1 at the xhigh reasoning setting, up from 4.4 for Glimmer 1.0. Meta's own table, December 18, 2026.
+- Artificial Analysis Intelligence Index v5.1: 31, the highest of any open weights model under 40 billion parameters, up from 6 for Glimmer 1.0. Independent scoring by Artificial Analysis.
+- Quantization cost: about 2.0 percent accuracy loss for INT4 and 1.3 percent for NVFP4 across 16 benchmarks, as reported.
+- AA-Omniscience accuracy is 21 percent, and the model declines to answer 51 percent of questions, up from 5 percent. That caution cuts its hallucination rate from 84 percent to 34 percent.
+
+## How a 30B model fits on one GPU
+
+- The INT4 and NVFP4 checkpoints shrink the weights plus a 1 million token context to about 22 GiB.
+- With 32 GB of system RAM, the full 1M context fits.
+- On a 24 GB card (for example an RTX 4090), plan on a 512K context.
+- Pick the quantized checkpoint first. Full precision weights need far more memory than a single consumer card has.
 
 ## Step by step
 
-1. Open the Perplexity Mac app, or install the Perplexity CLI on macOS or Linux.
-2. Sign in with a Pro or Max plan. Perplexity for Engineering is included in those plans.
-3. Migrate your existing setup: chats, skills, and remote MCP servers import from Claude Code or Codex.
-4. Connect your machines: open Connected Devices, import your SSH config, and confirm each laptop, workstation, or remote server shows up.
-5. Start a first task on the machine that fits it: a quick test on the laptop, a heavy job on the GPU server.
-6. Review every diff before anything merges, and keep approval gates on for Teammates.
+1. Check your hardware: a 24 GB GPU (RTX 4090 class) or an Apple Silicon Mac with at least 32 GB of unified memory is the comfortable starting point.
+2. Download the INT4 or NVFP4 checkpoint of Muse Glimmer 1.5 from Hugging Face.
+3. Install muse-inference, Meta's open source local inference package, and start its HTTP server. It takes three commands and gives you tool calling plus multi session support.
+4. Or skip muse-inference and load the checkpoint in llama.cpp, vLLM, or SGLang if you already run one of those.
+5. Give the agent a small, real first task in a throwaway repo, and review every change before it touches anything that matters.
 
 ## Starter prompt
 
@@ -34,20 +38,20 @@ On December 17, 2026, Perplexity launched Perplexity for Engineering, a coding a
 Read this repo and map the riskiest files. Change nothing until I approve your plan.
 ```
 
-Then follow up in the same task: approve the plan, switch the model between messages if you want a second opinion, and let a second model review the diff before you merge.
+Then follow up in the same session: approve the plan, watch the tool calls, and review the diff before you merge.
 
 ## Gotchas
 
-- Windows and a browser version are not available yet, per launch reports. At launch it is the Mac app plus the CLI on macOS and Linux.
-- The 60.2 index score comes from one specific two model pairing in Perplexity's own post. No outside team had independently tested the full setup at launch time, so verify results on your own repository.
-- The cost comparisons are Perplexity's own Terminal-Bench runs. Treat them as reported numbers, not independent benchmarks.
-- Tasks run through Perplexity count toward your plan's Computer usage, so long Teammate jobs can eat the allowance. Check the meter before leaving big jobs running.
-- Teammates do not take consequential actions without approval. Keep that approval step on, especially for merges and rollouts.
+- Knowledge is the weak spot: AA-Omniscience accuracy is 21 percent, and the model declines 51 percent of questions. Verify facts it gives you, especially outside coding.
+- The headline DeepSWE jump is Meta reporting its own table. The independent Artificial Analysis index score (31) is the number to lean on until more outside testing lands.
+- No audio in or out, and at launch the model is not served on the Meta API. Local runtimes are the way in.
+- A 24 GB card holds 512K context, not the full 1M. If your agent needs the whole context, use 32 GB of system RAM or a bigger card.
 
 ## Episode
 
-Hear Liam and Stella break this down on Agentic Pod: https://youtu.be/AvZkZvelE0E
+Hear Liam and Stella break this down on Agentic Pod: https://youtu.be/6hvfZ_Doq-w
 
 ## Sources
 
-- Perplexity blog, December 17, 2026, Introducing Perplexity for Engineering: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
+- Meta blog, December 18, 2026, Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models: https://research.meta.ai/blog/muse-glimmer-1-5
+- Artificial Analysis, December 18, 2026, Muse Glimmer 1.5 Intelligence Index v5.1 analysis (artificialanalysis.ai)
