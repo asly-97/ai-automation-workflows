@@ -1,6 +1,6 @@
 # OpenAI Ships Its Own Reviewers: 3 Prebuilt Agents in the API
 
-Episode: link added after publish
+Episode: [Agentic Pod EP125 on YouTube](https://youtu.be/130PXaY4b7k)
 
 On December 23, 2026, OpenAI added three prebuilt agents to the Agents API beta: `openai-code-review-v1` for pull request review, `openai-ci-v1` for GitHub Actions CI diagnosis, and `openai-security-v1` for security regression review. Each ships with a model, written instructions, and read-only GitHub tools. OpenAI says they draw on many of the prompts, skills, and configurations its own engineers use internally.
 
