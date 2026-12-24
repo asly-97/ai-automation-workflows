@@ -1,6 +1,6 @@
 # SQLite Remembers Rows. Vilix AI Remembers the Conversation
 
-Episode: link added after publish
+Episode: [Agentic Pod EP124 on YouTube](https://youtu.be/YOXllJKP110)
 
 SQLite is free, zero configuration, one file, and it ships inside Python's standard library. For one agent on one machine it is often the right first memory. But it has a hard ceiling, and knowing where that ceiling sits saves you from rebuilding your memory layer twice.
 
